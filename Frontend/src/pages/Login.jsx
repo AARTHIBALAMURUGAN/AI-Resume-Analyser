@@ -202,7 +202,7 @@ function Login() {
           <a href="#" className="hover:text-slate-200">Support</a>
         </div>
         <p className="text-xs text-slate-600 mt-3">
-          © 2024 CareerAI Systems. Powered by Advanced Neural Networks.
+          © 2026 CareerAI Systems. Powered by Advanced Neural Networks.
         </p>
       </div>
 
